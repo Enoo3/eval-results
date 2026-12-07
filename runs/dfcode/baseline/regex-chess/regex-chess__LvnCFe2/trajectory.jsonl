@@ -1,0 +1,20 @@
+{"line": 1, "event": "non_json_text", "text_bytes": 22}
+{"line": 2, "event": "non_json_text", "text_bytes": 38}
+{"line": 3, "event": "non_json_text", "text_bytes": 61}
+{"line": 4, "event": "step_start", "kind": "step-start", "item": 1}
+{"line": 5, "event": "text", "kind": "text", "item": 2, "text_bytes": 134}
+{"line": 6, "event": "tool_use", "kind": "tool", "item": 3, "status": "completed", "tool": "read", "output_bytes": 5335}
+{"line": 7, "event": "step_finish", "kind": "step-finish", "item": 4, "stop_reason": "tool-calls"}
+{"line": 8, "event": "step_start", "kind": "step-start", "item": 5}
+{"line": 9, "event": "text", "kind": "text", "item": 6, "text_bytes": 331}
+{"line": 10, "event": "tool_use", "kind": "tool", "item": 7, "status": "completed", "tool": "bash", "first_program": "ls", "exit_code": 0, "output_bytes": 149}
+{"line": 11, "event": "step_finish", "kind": "step-finish", "item": 8, "stop_reason": "tool-calls"}
+{"line": 12, "event": "step_start", "kind": "step-start", "item": 9}
+{"line": 13, "event": "tool_use", "kind": "tool", "item": 10, "status": "completed", "tool": "apply_patch", "output_bytes": 51}
+{"line": 14, "event": "step_finish", "kind": "step-finish", "item": 11, "stop_reason": "tool-calls"}
+{"line": 15, "event": "step_start", "kind": "step-start", "item": 12}
+{"line": 16, "event": "tool_use", "kind": "tool", "item": 13, "status": "completed", "tool": "apply_patch", "output_bytes": 51}
+{"line": 17, "event": "step_finish", "kind": "step-finish", "item": 14, "stop_reason": "tool-calls"}
+{"line": 18, "event": "step_start", "kind": "step-start", "item": 15}
+{"line": 19, "event": "text", "kind": "text", "item": 16, "text_bytes": 321}
+{"line": 20, "event": "step_finish", "kind": "step-finish", "item": 17, "stop_reason": "stop"}

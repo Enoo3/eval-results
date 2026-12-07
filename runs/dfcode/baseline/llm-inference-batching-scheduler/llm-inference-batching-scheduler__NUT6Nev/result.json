@@ -1,0 +1,15 @@
+{
+  "agent": "DFCode",
+  "batch": "baseline",
+  "task": "llm-inference-batching-scheduler",
+  "trial": "llm-inference-batching-scheduler__NUT6Nev",
+  "reward": 0,
+  "tests": {
+    "passed": 5,
+    "failed": 1,
+    "skipped": 0
+  },
+  "events": 50,
+  "non_json_lines": 3,
+  "source_trace_sha256": "2785bd4eda5dd72642c78990964900a305c82d5eee43bc8037ba40665129e146"
+}

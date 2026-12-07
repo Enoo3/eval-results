@@ -1,0 +1,15 @@
+{
+  "agent": "Codex",
+  "batch": "external-ten-03",
+  "task": "regex-chess",
+  "trial": "regex-chess__C3Gt6v8",
+  "reward": 0,
+  "tests": {
+    "passed": 1,
+    "failed": 3,
+    "skipped": 0
+  },
+  "events": 11,
+  "non_json_lines": 0,
+  "source_trace_sha256": "fab707dc7d6b77f76656c54fc9cbc775e434ac0a4de0354532b9a085daf72f14"
+}

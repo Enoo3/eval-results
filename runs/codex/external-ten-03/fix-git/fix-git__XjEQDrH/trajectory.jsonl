@@ -1,0 +1,17 @@
+{"line": 1, "event": "thread.started"}
+{"line": 2, "event": "turn.started"}
+{"line": 3, "event": "item.completed", "kind": "agent_message", "item": 1, "text_bytes": 176}
+{"line": 4, "event": "item.started", "kind": "command_execution", "item": 2, "status": "in_progress", "first_program": "git", "exit_code": null, "output_bytes": 0}
+{"line": 5, "event": "item.completed", "kind": "command_execution", "item": 2, "status": "completed", "first_program": "git", "exit_code": 0, "output_bytes": 1457}
+{"line": 6, "event": "item.completed", "kind": "agent_message", "item": 3, "text_bytes": 218}
+{"line": 7, "event": "item.started", "kind": "command_execution", "item": 4, "status": "in_progress", "first_program": "git", "exit_code": null, "output_bytes": 0}
+{"line": 8, "event": "item.completed", "kind": "command_execution", "item": 4, "status": "completed", "first_program": "git", "exit_code": 0, "output_bytes": 5464}
+{"line": 9, "event": "item.started", "kind": "command_execution", "item": 5, "status": "in_progress", "first_program": "git", "exit_code": null, "output_bytes": 0}
+{"line": 10, "event": "item.completed", "kind": "command_execution", "item": 5, "status": "failed", "first_program": "git", "exit_code": 1, "output_bytes": 155}
+{"line": 11, "event": "item.completed", "kind": "agent_message", "item": 6, "text_bytes": 232}
+{"line": 12, "event": "item.started", "kind": "command_execution", "item": 7, "status": "in_progress", "first_program": "git", "exit_code": null, "output_bytes": 0}
+{"line": 13, "event": "item.completed", "kind": "command_execution", "item": 7, "status": "completed", "first_program": "git", "exit_code": 0, "output_bytes": 4083}
+{"line": 14, "event": "item.started", "kind": "command_execution", "item": 8, "status": "in_progress", "first_program": "python3", "exit_code": null, "output_bytes": 0}
+{"line": 15, "event": "item.completed", "kind": "command_execution", "item": 8, "status": "completed", "first_program": "python3", "exit_code": 0, "output_bytes": 296}
+{"line": 16, "event": "item.completed", "kind": "agent_message", "item": 9, "text_bytes": 231}
+{"line": 17, "event": "turn.completed"}

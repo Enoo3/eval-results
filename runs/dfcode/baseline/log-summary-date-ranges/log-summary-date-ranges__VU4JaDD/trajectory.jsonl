@@ -1,0 +1,13 @@
+{"line": 1, "event": "step_start", "kind": "step-start", "item": 1}
+{"line": 2, "event": "text", "kind": "text", "item": 2, "text_bytes": 122}
+{"line": 3, "event": "tool_use", "kind": "tool", "item": 3, "status": "completed", "tool": "bash", "first_program": "ls", "exit_code": 0, "output_bytes": 10015}
+{"line": 4, "event": "step_finish", "kind": "step-finish", "item": 4, "stop_reason": "tool-calls"}
+{"line": 5, "event": "step_start", "kind": "step-start", "item": 5}
+{"line": 6, "event": "tool_use", "kind": "tool", "item": 6, "status": "completed", "tool": "bash", "first_program": "head", "exit_code": 0, "output_bytes": 323}
+{"line": 7, "event": "step_finish", "kind": "step-finish", "item": 7, "stop_reason": "tool-calls"}
+{"line": 8, "event": "step_start", "kind": "step-start", "item": 8}
+{"line": 9, "event": "tool_use", "kind": "tool", "item": 9, "status": "completed", "tool": "bash", "first_program": "python3", "exit_code": 0, "output_bytes": 350}
+{"line": 10, "event": "step_finish", "kind": "step-finish", "item": 10, "stop_reason": "tool-calls"}
+{"line": 11, "event": "step_start", "kind": "step-start", "item": 11}
+{"line": 12, "event": "text", "kind": "text", "item": 12, "text_bytes": 167}
+{"line": 13, "event": "step_finish", "kind": "step-finish", "item": 13, "stop_reason": "stop"}

@@ -1,0 +1,15 @@
+{
+  "agent": "Codex",
+  "batch": "external-ten-03",
+  "task": "raman-fitting",
+  "trial": "raman-fitting__gFSrKow",
+  "reward": 0,
+  "tests": {
+    "passed": 1,
+    "failed": 2,
+    "skipped": 0
+  },
+  "events": 23,
+  "non_json_lines": 0,
+  "source_trace_sha256": "7a1547bbf0154b4c032dc08bdf6a4f2ed470960517835b2404e3b524f7399c70"
+}

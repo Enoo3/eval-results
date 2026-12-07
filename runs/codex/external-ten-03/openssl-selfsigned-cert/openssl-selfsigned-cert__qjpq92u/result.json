@@ -1,0 +1,15 @@
+{
+  "agent": "Codex",
+  "batch": "external-ten-03",
+  "task": "openssl-selfsigned-cert",
+  "trial": "openssl-selfsigned-cert__qjpq92u",
+  "reward": 1,
+  "tests": {
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0
+  },
+  "events": 9,
+  "non_json_lines": 0,
+  "source_trace_sha256": "ea5e50c3f802b46cd98e813d1c13ef086ba964c62a76cb11a893c7d40ff27325"
+}

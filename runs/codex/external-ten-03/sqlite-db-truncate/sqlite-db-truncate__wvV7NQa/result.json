@@ -1,0 +1,15 @@
+{
+  "agent": "Codex",
+  "batch": "external-ten-03",
+  "task": "sqlite-db-truncate",
+  "trial": "sqlite-db-truncate__wvV7NQa",
+  "reward": 1,
+  "tests": {
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "events": 16,
+  "non_json_lines": 0,
+  "source_trace_sha256": "14d6c8be1ec913085bcd5d344bae5dd9a747d4d884dd66e722f9c8b9102b1ea2"
+}

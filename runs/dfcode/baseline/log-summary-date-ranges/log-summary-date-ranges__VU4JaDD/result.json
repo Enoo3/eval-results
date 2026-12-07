@@ -1,0 +1,15 @@
+{
+  "agent": "DFCode",
+  "batch": "baseline",
+  "task": "log-summary-date-ranges",
+  "trial": "log-summary-date-ranges__VU4JaDD",
+  "reward": 1,
+  "tests": {
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "events": 13,
+  "non_json_lines": 0,
+  "source_trace_sha256": "c42aa843ba822705ed19e6b9aa924dda76a03320499d14f1f5c5b4140a5d03d1"
+}

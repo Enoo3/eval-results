@@ -1,0 +1,15 @@
+{
+  "agent": "DFCode",
+  "batch": "baseline",
+  "task": "raman-fitting",
+  "trial": "raman-fitting__BPa7Qbx",
+  "reward": 0,
+  "tests": {
+    "passed": 1,
+    "failed": 2,
+    "skipped": 0
+  },
+  "events": 43,
+  "non_json_lines": 0,
+  "source_trace_sha256": "3bf6c5936bdec81a64a035c172e9b44787fc859d1f3a12798ae1262c0ba81a9a"
+}

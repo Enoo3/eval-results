@@ -1,0 +1,15 @@
+{
+  "agent": "Codex",
+  "batch": "external-ten-03",
+  "task": "cancel-async-tasks",
+  "trial": "cancel-async-tasks__M8kfvb2",
+  "reward": 0,
+  "tests": {
+    "passed": 2,
+    "failed": 4,
+    "skipped": 0
+  },
+  "events": 15,
+  "non_json_lines": 0,
+  "source_trace_sha256": "7ad315d2c8c354ad58a678f48d8f6ef1ee6044d1fb24d54bf1476b63d123205d"
+}

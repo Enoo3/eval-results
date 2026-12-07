@@ -1,0 +1,9 @@
+{"line": 1, "event": "thread.started"}
+{"line": 2, "event": "turn.started"}
+{"line": 3, "event": "item.completed", "kind": "agent_message", "item": 1, "text_bytes": 156}
+{"line": 4, "event": "item.started", "kind": "command_execution", "item": 2, "status": "in_progress", "first_program": "mkdir", "exit_code": null, "output_bytes": 0}
+{"line": 5, "event": "item.completed", "kind": "command_execution", "item": 2, "status": "completed", "first_program": "mkdir", "exit_code": 0, "output_bytes": 302}
+{"line": 6, "event": "item.started", "kind": "command_execution", "item": 3, "status": "in_progress", "exit_code": null, "output_bytes": 0}
+{"line": 7, "event": "item.completed", "kind": "command_execution", "item": 3, "status": "completed", "exit_code": 0, "output_bytes": 624}
+{"line": 8, "event": "item.completed", "kind": "agent_message", "item": 4, "text_bytes": 555}
+{"line": 9, "event": "turn.completed"}

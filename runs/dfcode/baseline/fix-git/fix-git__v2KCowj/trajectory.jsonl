@@ -1,0 +1,42 @@
+{"line": 1, "event": "step_start", "kind": "step-start", "item": 1}
+{"line": 2, "event": "text", "kind": "text", "item": 2, "text_bytes": 155}
+{"line": 3, "event": "tool_use", "kind": "tool", "item": 3, "status": "completed", "tool": "bash", "first_program": "git", "exit_code": 0, "output_bytes": 40}
+{"line": 4, "event": "tool_use", "kind": "tool", "item": 4, "status": "completed", "tool": "bash", "first_program": "git", "exit_code": 0, "output_bytes": 2450}
+{"line": 5, "event": "tool_use", "kind": "tool", "item": 5, "status": "completed", "tool": "bash", "first_program": "git", "exit_code": 0, "output_bytes": 555}
+{"line": 6, "event": "step_finish", "kind": "step-finish", "item": 6, "stop_reason": "tool-calls"}
+{"line": 7, "event": "step_start", "kind": "step-start", "item": 7}
+{"line": 8, "event": "text", "kind": "text", "item": 8, "text_bytes": 318}
+{"line": 9, "event": "tool_use", "kind": "tool", "item": 9, "status": "completed", "tool": "bash", "first_program": "git", "exit_code": 0, "output_bytes": 5448}
+{"line": 10, "event": "tool_use", "kind": "tool", "item": 10, "status": "completed", "tool": "bash", "first_program": "git", "exit_code": 0, "output_bytes": 133}
+{"line": 11, "event": "step_finish", "kind": "step-finish", "item": 11, "stop_reason": "tool-calls"}
+{"line": 12, "event": "step_start", "kind": "step-start", "item": 12}
+{"line": 13, "event": "tool_use", "kind": "tool", "item": 13, "status": "completed", "tool": "bash", "first_program": "git", "exit_code": 0, "output_bytes": 1547}
+{"line": 14, "event": "step_finish", "kind": "step-finish", "item": 14, "stop_reason": "tool-calls"}
+{"line": 15, "event": "step_start", "kind": "step-start", "item": 15}
+{"line": 16, "event": "text", "kind": "text", "item": 16, "text_bytes": 295}
+{"line": 17, "event": "tool_use", "kind": "tool", "item": 17, "status": "completed", "tool": "bash", "first_program": "git", "exit_code": 1, "output_bytes": 155}
+{"line": 18, "event": "step_finish", "kind": "step-finish", "item": 18, "stop_reason": "tool-calls"}
+{"line": 19, "event": "step_start", "kind": "step-start", "item": 19}
+{"line": 20, "event": "text", "kind": "text", "item": 20, "text_bytes": 223}
+{"line": 21, "event": "tool_use", "kind": "tool", "item": 21, "status": "completed", "tool": "read", "output_bytes": 1086}
+{"line": 22, "event": "step_finish", "kind": "step-finish", "item": 22, "stop_reason": "tool-calls"}
+{"line": 23, "event": "step_start", "kind": "step-start", "item": 23}
+{"line": 24, "event": "tool_use", "kind": "tool", "item": 24, "status": "completed", "tool": "apply_patch", "output_bytes": 58}
+{"line": 25, "event": "step_finish", "kind": "step-finish", "item": 25, "stop_reason": "tool-calls"}
+{"line": 26, "event": "step_start", "kind": "step-start", "item": 26}
+{"line": 27, "event": "tool_use", "kind": "tool", "item": 27, "status": "completed", "tool": "bash", "first_program": "git", "exit_code": 2, "output_bytes": 329}
+{"line": 28, "event": "step_finish", "kind": "step-finish", "item": 28, "stop_reason": "tool-calls"}
+{"line": 29, "event": "step_start", "kind": "step-start", "item": 29}
+{"line": 30, "event": "text", "kind": "text", "item": 30, "text_bytes": 200}
+{"line": 31, "event": "tool_use", "kind": "tool", "item": 31, "status": "completed", "tool": "apply_patch", "output_bytes": 58}
+{"line": 32, "event": "step_finish", "kind": "step-finish", "item": 32, "stop_reason": "tool-calls"}
+{"line": 33, "event": "step_start", "kind": "step-start", "item": 33}
+{"line": 34, "event": "tool_use", "kind": "tool", "item": 34, "status": "completed", "tool": "bash", "first_program": "git", "exit_code": 0, "output_bytes": 5117}
+{"line": 35, "event": "step_finish", "kind": "step-finish", "item": 35, "stop_reason": "tool-calls"}
+{"line": 36, "event": "step_start", "kind": "step-start", "item": 36}
+{"line": 37, "event": "text", "kind": "text", "item": 37, "text_bytes": 206}
+{"line": 38, "event": "tool_use", "kind": "tool", "item": 38, "status": "completed", "tool": "bash", "first_program": "git", "exit_code": 0, "output_bytes": 132}
+{"line": 39, "event": "step_finish", "kind": "step-finish", "item": 39, "stop_reason": "tool-calls"}
+{"line": 40, "event": "step_start", "kind": "step-start", "item": 40}
+{"line": 41, "event": "text", "kind": "text", "item": 41, "text_bytes": 281}
+{"line": 42, "event": "step_finish", "kind": "step-finish", "item": 42, "stop_reason": "stop"}

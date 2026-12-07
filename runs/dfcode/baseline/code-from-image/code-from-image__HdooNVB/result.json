@@ -1,0 +1,15 @@
+{
+  "agent": "DFCode",
+  "batch": "baseline",
+  "task": "code-from-image",
+  "trial": "code-from-image__HdooNVB",
+  "reward": 0,
+  "tests": {
+    "passed": 0,
+    "failed": 2,
+    "skipped": 0
+  },
+  "events": 15,
+  "non_json_lines": 0,
+  "source_trace_sha256": "a218c0f7ddfb9a674f07cc501c0de1d024fd6fe639b1e6d7d897457a17b97089"
+}

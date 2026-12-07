@@ -1,0 +1,15 @@
+{
+  "agent": "DFCode",
+  "batch": "baseline",
+  "task": "fix-git",
+  "trial": "fix-git__v2KCowj",
+  "reward": 1,
+  "tests": {
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "events": 42,
+  "non_json_lines": 0,
+  "source_trace_sha256": "a593a6c98160a4bc3c20827a80becb323d8a23ef25bfc29d116d7bba850f7dbe"
+}

@@ -1,0 +1,15 @@
+{
+  "agent": "Codex",
+  "batch": "external-ten-03",
+  "task": "log-summary-date-ranges",
+  "trial": "log-summary-date-ranges__K57yCBD",
+  "reward": 0,
+  "tests": {
+    "passed": 1,
+    "failed": 1,
+    "skipped": 0
+  },
+  "events": 9,
+  "non_json_lines": 0,
+  "source_trace_sha256": "3eb43d623f5a5a1450ff971a3d56900f030544991370a7d6c93e88b1a8bab797"
+}

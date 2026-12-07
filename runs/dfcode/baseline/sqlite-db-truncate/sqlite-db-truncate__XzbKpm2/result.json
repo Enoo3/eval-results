@@ -1,0 +1,15 @@
+{
+  "agent": "DFCode",
+  "batch": "baseline",
+  "task": "sqlite-db-truncate",
+  "trial": "sqlite-db-truncate__XzbKpm2",
+  "reward": 1,
+  "tests": {
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "events": 39,
+  "non_json_lines": 0,
+  "source_trace_sha256": "8ce960df843524e656fa636bf2ea511e69234bc1f5108a4fa8d053ae500ae181"
+}

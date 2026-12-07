@@ -1,0 +1,15 @@
+{
+  "agent": "Codex",
+  "batch": "external-ten-03",
+  "task": "llm-inference-batching-scheduler",
+  "trial": "llm-inference-batching-scheduler__RiXc94k",
+  "reward": 1,
+  "tests": {
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0
+  },
+  "events": 34,
+  "non_json_lines": 0,
+  "source_trace_sha256": "fe8e5a9f38be0f477c6861853d5cf64556ea69609c4e7413704e20990e5e4649"
+}

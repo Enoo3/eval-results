@@ -1,0 +1,15 @@
+{
+  "agent": "DFCode",
+  "batch": "baseline",
+  "task": "gcode-to-text",
+  "trial": "gcode-to-text__LCytpdC",
+  "reward": 0,
+  "tests": {
+    "passed": 1,
+    "failed": 1,
+    "skipped": 0
+  },
+  "events": 41,
+  "non_json_lines": 0,
+  "source_trace_sha256": "f780d6d0db07245dc6b2359197a7cea9fe8ee9c42534eb081a2f2b22b0fe7178"
+}

@@ -1,0 +1,15 @@
+{
+  "agent": "Codex",
+  "batch": "external-ten-03",
+  "task": "gcode-to-text",
+  "trial": "gcode-to-text__Aeqp5M9",
+  "reward": 0,
+  "tests": {
+    "passed": 1,
+    "failed": 1,
+    "skipped": 0
+  },
+  "events": 40,
+  "non_json_lines": 0,
+  "source_trace_sha256": "aac0d0d74c83f2072d8959f1f1eb5f80f78fd6806476f078511d46c3d4b33d73"
+}

@@ -1,0 +1,15 @@
+{
+  "agent": "DFCode",
+  "batch": "baseline",
+  "task": "regex-chess",
+  "trial": "regex-chess__LvnCFe2",
+  "reward": 0,
+  "tests": {
+    "passed": 1,
+    "failed": 3,
+    "skipped": 0
+  },
+  "events": 17,
+  "non_json_lines": 3,
+  "source_trace_sha256": "3a7b9660fbf6c8d7d2171c279b07c504a5b1964debb36862f4e012b9835828af"
+}

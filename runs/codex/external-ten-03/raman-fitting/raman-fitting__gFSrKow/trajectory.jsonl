@@ -1,0 +1,23 @@
+{"line": 1, "event": "thread.started"}
+{"line": 2, "event": "turn.started"}
+{"line": 3, "event": "item.completed", "kind": "agent_message", "item": 1, "text_bytes": 122}
+{"line": 4, "event": "item.started", "kind": "command_execution", "item": 2, "status": "in_progress", "first_program": "rg", "exit_code": null, "output_bytes": 0}
+{"line": 5, "event": "item.completed", "kind": "command_execution", "item": 2, "status": "failed", "first_program": "rg", "exit_code": 127, "output_bytes": 41}
+{"line": 6, "event": "item.started", "kind": "command_execution", "item": 3, "status": "in_progress", "first_program": "find", "exit_code": null, "output_bytes": 0}
+{"line": 7, "event": "item.completed", "kind": "command_execution", "item": 3, "status": "completed", "first_program": "find", "exit_code": 0, "output_bytes": 15}
+{"line": 8, "event": "item.started", "kind": "command_execution", "item": 4, "status": "in_progress", "first_program": "head", "exit_code": null, "output_bytes": 0}
+{"line": 9, "event": "item.completed", "kind": "command_execution", "item": 4, "status": "completed", "first_program": "head", "exit_code": 0, "output_bytes": 540}
+{"line": 10, "event": "item.started", "kind": "command_execution", "item": 5, "status": "in_progress", "first_program": "tail", "exit_code": null, "output_bytes": 0}
+{"line": 11, "event": "item.completed", "kind": "command_execution", "item": 5, "status": "completed", "first_program": "tail", "exit_code": 0, "output_bytes": 518}
+{"line": 12, "event": "item.started", "kind": "command_execution", "item": 6, "status": "in_progress", "first_program": "python3", "exit_code": null, "output_bytes": 0}
+{"line": 13, "event": "item.completed", "kind": "command_execution", "item": 6, "status": "failed", "first_program": "python3", "exit_code": 1, "output_bytes": 118}
+{"line": 14, "event": "item.started", "kind": "command_execution", "item": 7, "status": "in_progress", "first_program": "python3", "exit_code": null, "output_bytes": 0}
+{"line": 15, "event": "item.completed", "kind": "command_execution", "item": 7, "status": "completed", "first_program": "python3", "exit_code": 0, "output_bytes": 651}
+{"line": 16, "event": "item.started", "kind": "command_execution", "item": 8, "status": "in_progress", "first_program": "python3", "exit_code": null, "output_bytes": 0}
+{"line": 17, "event": "item.completed", "kind": "command_execution", "item": 8, "status": "completed", "first_program": "python3", "exit_code": 0, "output_bytes": 3564}
+{"line": 18, "event": "item.started", "kind": "command_execution", "item": 9, "status": "in_progress", "first_program": "python3", "exit_code": null, "output_bytes": 0}
+{"line": 19, "event": "item.completed", "kind": "command_execution", "item": 9, "status": "completed", "first_program": "python3", "exit_code": 0, "output_bytes": 186}
+{"line": 20, "event": "item.started", "kind": "command_execution", "item": 10, "status": "in_progress", "first_program": "cat", "exit_code": null, "output_bytes": 0}
+{"line": 21, "event": "item.completed", "kind": "command_execution", "item": 10, "status": "completed", "first_program": "cat", "exit_code": 0, "output_bytes": 518}
+{"line": 22, "event": "item.completed", "kind": "agent_message", "item": 11, "text_bytes": 193}
+{"line": 23, "event": "turn.completed"}

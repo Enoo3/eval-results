@@ -1,0 +1,15 @@
+{
+  "agent": "DFCode",
+  "batch": "baseline",
+  "task": "openssl-selfsigned-cert",
+  "trial": "openssl-selfsigned-cert__3QYy4u5",
+  "reward": 1,
+  "tests": {
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0
+  },
+  "events": 19,
+  "non_json_lines": 3,
+  "source_trace_sha256": "a2e6bda59386540491d0fa4887eab24407d67c11a0ea8cf08e334be8e46ec200"
+}

@@ -1,0 +1,15 @@
+{
+  "agent": "DFCode",
+  "batch": "baseline",
+  "task": "cancel-async-tasks",
+  "trial": "cancel-async-tasks__puJHDEb",
+  "reward": 0,
+  "tests": {
+    "passed": 3,
+    "failed": 3,
+    "skipped": 0
+  },
+  "events": 10,
+  "non_json_lines": 3,
+  "source_trace_sha256": "9c47296e5b8955e3c8cf913f5926ae1ed4eaed8f133ce20c4f156abaf6caaca4"
+}

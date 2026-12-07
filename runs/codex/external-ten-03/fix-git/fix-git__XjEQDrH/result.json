@@ -1,0 +1,15 @@
+{
+  "agent": "Codex",
+  "batch": "external-ten-03",
+  "task": "fix-git",
+  "trial": "fix-git__XjEQDrH",
+  "reward": 1,
+  "tests": {
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "events": 17,
+  "non_json_lines": 0,
+  "source_trace_sha256": "014e3ebc566efc91303374f0ac039708c5cbc1873501ac5414155fcea1b75a21"
+}

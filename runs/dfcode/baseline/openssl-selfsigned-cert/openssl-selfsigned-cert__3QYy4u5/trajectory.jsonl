@@ -1,0 +1,22 @@
+{"line": 1, "event": "step_start", "kind": "step-start", "item": 1}
+{"line": 2, "event": "text", "kind": "text", "item": 2, "text_bytes": 127}
+{"line": 3, "event": "tool_use", "kind": "tool", "item": 3, "status": "completed", "tool": "bash", "first_program": "ls", "exit_code": 2, "output_bytes": 102}
+{"line": 4, "event": "step_finish", "kind": "step-finish", "item": 4, "stop_reason": "tool-calls"}
+{"line": 5, "event": "step_start", "kind": "step-start", "item": 5}
+{"line": 6, "event": "step_finish", "kind": "step-finish", "item": 6, "stop_reason": "tool-calls"}
+{"line": 7, "event": "step_start", "kind": "step-start", "item": 7}
+{"line": 8, "event": "tool_use", "kind": "tool", "item": 8, "status": "completed", "tool": "bash", "first_program": "mkdir", "exit_code": 0, "output_bytes": 1031}
+{"line": 9, "event": "step_finish", "kind": "step-finish", "item": 9, "stop_reason": "tool-calls"}
+{"line": 10, "event": "step_start", "kind": "step-start", "item": 10}
+{"line": 11, "event": "non_json_text", "text_bytes": 22}
+{"line": 12, "event": "non_json_text", "text_bytes": 38}
+{"line": 13, "event": "non_json_text", "text_bytes": 61}
+{"line": 14, "event": "text", "kind": "text", "item": 11, "text_bytes": 160}
+{"line": 15, "event": "tool_use", "kind": "tool", "item": 12, "status": "completed", "tool": "apply_patch", "output_bytes": 57}
+{"line": 16, "event": "step_finish", "kind": "step-finish", "item": 13, "stop_reason": "tool-calls"}
+{"line": 17, "event": "step_start", "kind": "step-start", "item": 14}
+{"line": 18, "event": "tool_use", "kind": "tool", "item": 15, "status": "completed", "tool": "bash", "first_program": "python3", "exit_code": 0, "output_bytes": 368}
+{"line": 19, "event": "step_finish", "kind": "step-finish", "item": 16, "stop_reason": "tool-calls"}
+{"line": 20, "event": "step_start", "kind": "step-start", "item": 17}
+{"line": 21, "event": "text", "kind": "text", "item": 18, "text_bytes": 620}
+{"line": 22, "event": "step_finish", "kind": "step-finish", "item": 19, "stop_reason": "stop"}

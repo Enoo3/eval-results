@@ -1,0 +1,15 @@
+{
+  "agent": "Codex",
+  "batch": "external-ten-03",
+  "task": "code-from-image",
+  "trial": "code-from-image__hFqtLKv",
+  "reward": 1,
+  "tests": {
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "events": 11,
+  "non_json_lines": 0,
+  "source_trace_sha256": "c45b894c3cfc87ca2dffb1bac508cb4adc61a08c5ea4a7e65ae3e26a76ad82c0"
+}
